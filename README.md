@@ -43,8 +43,8 @@ The platform lets students request rides, set their own price, choose flexible p
   - Payment type selection  
 
 ### Frontend
-- Modern JavaScript/TypeScript framework (React/Next.js — or specify if different)
-- TailwindCSS or other styling tools (tell me if you want this added)
+- **React 18** with **TypeScript**, built with **Vite**
+- **Tailwind CSS** with **shadcn/ui** components (built on Radix UI)
 
 ### AI-Assisted Development
 Many components, helper functions, and backend logic were built with AI assistance for rapid prototyping during the hackathon.
@@ -73,9 +73,8 @@ This project was submitted during a university codathon/hackathon and earned **3
 
 ## 🤝 Contributions
 This project was built primarily for a student hackathon, but it's designed to be extended — better routing, map integration, real payments, etc.
-If you’d like a **Future Improvements** section or **Architecture Diagram**, say the word.
 
 ---
 
 ## 📄 License
-
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
